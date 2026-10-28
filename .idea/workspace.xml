@@ -1,0 +1,276 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="ALL" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="ae808f26-d8c0-4662-8eaf-38bb86236dc9" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/test_fixture_finalizer.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/test_palindrome.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/test_unittest_skip.py" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Python Script" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.000000000004448" />
+      <entry key="MS500" value="1.0053671941138458" />
+      <entry key="S2" value="1.3054991849846944" />
+      <entry key="S5" value="1.917431384846254" />
+      <entry key="S10" value="2.8752516690392023" />
+      <entry key="S30" value="7.307766826351537" />
+      <entry key="S60" value="13.487574481971304" />
+      <entry key="M2" value="24.862721633810914" />
+      <entry key="M5" value="58.21540028633746" />
+      <entry key="M10" value="101.82084863041828" />
+      <entry key="M15" value="129.89993636330763" />
+      <entry key="M30" value="171.68640722535378" />
+      <entry key="H1" value="200.2595052127989" />
+      <entry key="H2" value="217.11166983289496" />
+      <entry key="H4" value="226.28399063882574" />
+      <entry key="D1" value="234.34133056858437" />
+      <entry key="W1" value="235.76206257294243" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="4.412007177080567E-286" />
+      <entry key="MS500" value="8.49038222580245E-58" />
+      <entry key="S2" value="5.3979867042318504E-15" />
+      <entry key="S5" value="1.9628753638729225E-6" />
+      <entry key="S10" value="0.0014010265449831765" />
+      <entry key="S30" value="0.11208532601230081" />
+      <entry key="S60" value="0.351181766504098" />
+      <entry key="M2" value="0.7583198968903574" />
+      <entry key="M5" value="1.801533950561912" />
+      <entry key="M10" value="3.154110151427412" />
+      <entry key="M15" value="4.088298210506404" />
+      <entry key="M30" value="5.565814631687273" />
+      <entry key="H1" value="6.626479880969186" />
+      <entry key="H2" value="7.268192149863682" />
+      <entry key="H4" value="7.62198684329323" />
+      <entry key="D1" value="7.935238559356114" />
+      <entry key="W1" value="7.990704233237163" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="0.9330329915368082" />
+      <entry key="MS500" value="0.9871865982591587" />
+      <entry key="S2" value="1.2068850353956497" />
+      <entry key="S5" value="1.818821440040284" />
+      <entry key="S10" value="2.781947871809151" />
+      <entry key="S30" value="7.282471975371697" />
+      <entry key="S60" value="13.697398585174229" />
+      <entry key="M2" value="25.49362258329084" />
+      <entry key="M5" value="59.91367560353069" />
+      <entry key="M10" value="104.88909808223856" />
+      <entry key="M15" value="133.91519911642288" />
+      <entry key="M30" value="177.20325765999152" />
+      <entry key="H1" value="206.857050925955" />
+      <entry key="H2" value="224.36405045632443" />
+      <entry key="H4" value="233.89770139848616" />
+      <entry key="D1" value="242.2751351579848" />
+      <entry key="W1" value="243.75256057196512" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 7,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="3LKak5TqoKjVHWrA9f1YqUR4WyN" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "Python tests.Python tests for custom_test_runner.SampleTests.test_login.executor": "Run",
+    "Python tests.Python tests for test_fixture_finalizer.test_database_query.executor": "Run",
+    "Python tests.Python tests for test_palindrome.test_palindrome.executor": "Run",
+    "Python tests.Python tests for test_parameterize.test_add.executor": "Run",
+    "Python tests.Python tests in custom_test_runner.py.executor": "Run",
+    "Python tests.Python tests in test_unittest_skip.py.executor": "Run",
+    "Python tests.pytest for test_fixture_finalizer.test_database_query.executor": "Run",
+    "Python tests.pytest for test_palindrome.test_palindrome.executor": "Run",
+    "Python tests.pytest in test_unittest_skip.py.executor": "Run",
+    "Python.custome_test_runner.executor": "Run",
+    "Python.test_parameterize.executor": "Run",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1": "true",
+    "git-widget-placeholder": "python-snippet",
+    "junie.onboarding.icon.badge.shown": "true",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.jshint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.jshint": "",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "python.packages.toolwindow.project.migrated.to.right.top.v2": "true",
+    "settings.editor.selected.configurable": "com.jetbrains.python.configuration.PyActiveSdkModuleConfigurable",
+    "to.speed.mode.migration.done": "true"
+  }
+}]]></component>
+  <component name="RunManager" selected="Python tests.pytest for test_palindrome.test_palindrome">
+    <configuration name="custome_test_runner" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="SDK_NAME" value="~\PycharmProjects\Python-Practice\.venv" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
+      <option name="IS_MODULE_SDK" value="false" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="DEBUG_JUST_MY_CODE" value="false" />
+      <module name="" />
+      <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
+      <option name="RUN_TOOL" value="" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/custome_test_runner.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <configuration name="Python tests for test_parameterize.test_add" type="tests" factoryName="Autodetect" temporary="true" nameIsGenerated="true">
+      <module name="Python-Practice" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="DEBUG_JUST_MY_CODE" value="false" />
+      <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
+      <option name="RUN_TOOL" value="" />
+      <option name="_new_additionalArguments" value="&quot;&quot;" />
+      <option name="_new_target" value="&quot;test_parameterize.test_add&quot;" />
+      <option name="_new_targetType" value="&quot;PYTHON&quot;" />
+      <method v="2" />
+    </configuration>
+    <configuration name="pytest for test_fixture_finalizer.test_database_query" type="tests" factoryName="py.test" temporary="true" nameIsGenerated="true">
+      <module name="Python-Practice" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="DEBUG_JUST_MY_CODE" value="false" />
+      <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
+      <option name="RUN_TOOL" value="" />
+      <option name="_new_keywords" value="&quot;&quot;" />
+      <option name="_new_parameters" value="&quot;&quot;" />
+      <option name="_new_additionalArguments" value="&quot;&quot;" />
+      <option name="_new_target" value="&quot;test_fixture_finalizer.test_database_query&quot;" />
+      <option name="_new_targetType" value="&quot;PYTHON&quot;" />
+      <method v="2" />
+    </configuration>
+    <configuration name="pytest for test_palindrome.test_palindrome" type="tests" factoryName="py.test" temporary="true" nameIsGenerated="true">
+      <module name="Python-Practice" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="DEBUG_JUST_MY_CODE" value="false" />
+      <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
+      <option name="RUN_TOOL" value="" />
+      <option name="_new_keywords" value="&quot;&quot;" />
+      <option name="_new_parameters" value="&quot;&quot;" />
+      <option name="_new_additionalArguments" value="&quot;&quot;" />
+      <option name="_new_target" value="&quot;test_palindrome.test_palindrome&quot;" />
+      <option name="_new_targetType" value="&quot;PYTHON&quot;" />
+      <method v="2" />
+    </configuration>
+    <configuration name="pytest in test_unittest_skip.py" type="tests" factoryName="py.test" temporary="true" nameIsGenerated="true">
+      <module name="Python-Practice" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="DEBUG_JUST_MY_CODE" value="false" />
+      <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
+      <option name="RUN_TOOL" value="" />
+      <option name="_new_keywords" value="&quot;&quot;" />
+      <option name="_new_parameters" value="&quot;&quot;" />
+      <option name="_new_additionalArguments" value="&quot;&quot;" />
+      <option name="_new_target" value="&quot;$PROJECT_DIR$/test_unittest_skip.py&quot;" />
+      <option name="_new_targetType" value="&quot;PATH&quot;" />
+      <method v="2" />
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Python tests.pytest for test_palindrome.test_palindrome" />
+        <item itemvalue="Python tests.pytest in test_unittest_skip.py" />
+        <item itemvalue="Python tests.pytest for test_fixture_finalizer.test_database_query" />
+        <item itemvalue="Python.custome_test_runner" />
+        <item itemvalue="Python tests.Python tests for test_parameterize.test_add" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-python-sdk-73a66231627c-5bd6d13a2a75-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-262.10968.92" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="ae808f26-d8c0-4662-8eaf-38bb86236dc9" name="Changes" comment="" />
+      <created>1793205352977</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1793205352977</updated>
+      <workItem from="1793205354009" duration="2880000" />
+      <workItem from="1793208559476" duration="11000" />
+      <workItem from="1793208635060" duration="470000" />
+      <workItem from="1793209113387" duration="582000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="com.intellij.coverage.CoverageDataManagerImpl">
+    <SUITE FILE_PATH="coverage/Python_Practice$test_parameterize.coverage" NAME="test_parameterize Coverage Results" MODIFIED="1793209070237" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/Python_Practice$.coverage" NAME=" Coverage Results" MODIFIED="1793209187723" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/Python_Practice$pytest_in_test_unittest_skip_py.coverage" NAME="pytest in test_unittest_skip.py Coverage Results" MODIFIED="1793209518922" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/Python_Practice$pytest_for_test_palindrome_test_palindrome.coverage" NAME="pytest for test_palindrome.test_palindrome Coverage Results" MODIFIED="1793209661256" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/Python_Practice$custome_test_runner.coverage" NAME="custome_test_runner Coverage Results" MODIFIED="1793209207007" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/Python_Practice$pytest_for_test_fixture_finalizer_test_database_query.coverage" NAME="pytest for test_fixture_finalizer.test_database_query Coverage Results" MODIFIED="1793209341375" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+  </component>
+</project>
