@@ -1,0 +1,706 @@
+{
+  "meta": {
+    "generatedAt": "2026-12-03T08:04:52.410Z",
+    "rangeLabel": "all",
+    "agents": [
+      "claude"
+    ],
+    "projectFilter": "all",
+    "totals": {
+      "sessions": 1,
+      "durationMs": 169492661,
+      "turns": 49,
+      "files": 14,
+      "netLines": 444,
+      "toolCallsTotal": 46,
+      "toolSuccessRate": 89.1,
+      "totalCostUSD": 0,
+      "cacheReadCostUSD": 0,
+      "pricedSessions": 1
+    },
+    "unpricedModels": [
+      "bedrock/qwen.qwen3-coder-30b-a3b-v1:0"
+    ],
+    "estimatedModels": [],
+    "localModels": [],
+    "coverage": [
+      {
+        "agentName": "claude",
+        "total": 1,
+        "priced": 1,
+        "withLog": 1
+      }
+    ],
+    "userEmail": "haribabu_n@epam.com",
+    "periodStart": "2026-12-01T08:59:55.317Z",
+    "periodEnd": "2026-12-03T08:04:47.978Z"
+  },
+  "sessions": [
+    {
+      "sessionId": "16e0977d-2b63-422b-bb43-bcb5f78fd76d",
+      "agentName": "claude",
+      "provider": "ai-run-sso",
+      "title": "codemie-claude \"Use the sdlc-dev-assistant to implement the latest changes in this project.\"",
+      "project": "C:\\Users\\HaribabuN\\PycharmProjects\\Codemie capstone project",
+      "branch": "codemie",
+      "startTime": 1796115595317,
+      "durationMs": 169492661,
+      "turns": 49,
+      "fileOps": 14,
+      "linesAdded": 447,
+      "linesRemoved": 3,
+      "linesModified": 0,
+      "netLines": 444,
+      "filesChanged": 12,
+      "filesWritten": 11,
+      "filesEdited": 2,
+      "toolCallsTotal": 46,
+      "toolCallsSuccess": 41,
+      "toolCallsFailure": 5,
+      "models": [
+        "qwen3-coder-30b-a3b-v1"
+      ],
+      "languages": [
+        "markdown",
+        "javascript",
+        "json"
+      ],
+      "tools": [
+        {
+          "toolName": "Bash",
+          "totalCalls": 16,
+          "successCount": 11,
+          "failureCount": 5,
+          "successRate": 68.75
+        },
+        {
+          "toolName": "Write",
+          "totalCalls": 12,
+          "successCount": 12,
+          "failureCount": 0,
+          "successRate": 100
+        },
+        {
+          "toolName": "Read",
+          "totalCalls": 6,
+          "successCount": 6,
+          "failureCount": 0,
+          "successRate": 100
+        },
+        {
+          "toolName": "ReportFindings",
+          "totalCalls": 6,
+          "successCount": 6,
+          "failureCount": 0,
+          "successRate": 100
+        },
+        {
+          "toolName": "Glob",
+          "totalCalls": 3,
+          "successCount": 3,
+          "failureCount": 0,
+          "successRate": 100
+        },
+        {
+          "toolName": "Edit",
+          "totalCalls": 2,
+          "successCount": 2,
+          "failureCount": 0,
+          "successRate": 100
+        },
+        {
+          "toolName": "Skill",
+          "totalCalls": 1,
+          "successCount": 1,
+          "failureCount": 0,
+          "successRate": 100
+        }
+      ],
+      "tokens": {
+        "input": 1425073,
+        "output": 10580,
+        "cacheRead": 0,
+        "cacheCreation": 0,
+        "cacheCreation1h": 0,
+        "total": 1435653
+      },
+      "costUSD": 0,
+      "cacheReadCostUSD": 0,
+      "perModelCost": [
+        {
+          "model": "bedrock/qwen.qwen3-coder-30b-a3b-v1:0",
+          "tokens": {
+            "input": 1425073,
+            "output": 10580,
+            "cacheRead": 0,
+            "cacheCreation": 0,
+            "cacheCreation1h": 0,
+            "total": 1435653
+          },
+          "costUSD": 0,
+          "unpriced": true
+        }
+      ],
+      "hadLog": true,
+      "agentSessionFile": "C:\\Users\\HaribabuN\\.claude\\projects\\C--Users-HaribabuN-PycharmProjects-Codemie-capstone-project\\6280d43b-c01e-4cad-9cff-9319187674fe.jsonl",
+      "costSeries": [
+        {
+          "t": 1796115819679,
+          "cost": 0,
+          "tokens": 13858
+        },
+        {
+          "t": 1796115821753,
+          "cost": 0,
+          "tokens": 30575
+        },
+        {
+          "t": 1796115823781,
+          "cost": 0,
+          "tokens": 49069
+        },
+        {
+          "t": 1796115828385,
+          "cost": 0,
+          "tokens": 88392
+        },
+        {
+          "t": 1796115830416,
+          "cost": 0,
+          "tokens": 109107
+        },
+        {
+          "t": 1796115833617,
+          "cost": 0,
+          "tokens": 130597
+        },
+        {
+          "t": 1796115835655,
+          "cost": 0,
+          "tokens": 153033
+        },
+        {
+          "t": 1796115844880,
+          "cost": 0,
+          "tokens": 199346
+        },
+        {
+          "t": 1796115846582,
+          "cost": 0,
+          "tokens": 222856
+        },
+        {
+          "t": 1796115848718,
+          "cost": 0,
+          "tokens": 246680
+        },
+        {
+          "t": 1796115852540,
+          "cost": 0,
+          "tokens": 270978
+        },
+        {
+          "t": 1796115875035,
+          "cost": 0,
+          "tokens": 320243
+        },
+        {
+          "t": 1796115878358,
+          "cost": 0,
+          "tokens": 345186
+        },
+        {
+          "t": 1796115881473,
+          "cost": 0,
+          "tokens": 370361
+        },
+        {
+          "t": 1796115887146,
+          "cost": 0,
+          "tokens": 395932
+        },
+        {
+          "t": 1796115889506,
+          "cost": 0,
+          "tokens": 421694
+        },
+        {
+          "t": 1796115913632,
+          "cost": 0,
+          "tokens": 474454
+        },
+        {
+          "t": 1796115920428,
+          "cost": 0,
+          "tokens": 501065
+        },
+        {
+          "t": 1796115926867,
+          "cost": 0,
+          "tokens": 527748
+        },
+        {
+          "t": 1796115929552,
+          "cost": 0,
+          "tokens": 554530
+        },
+        {
+          "t": 1796115966248,
+          "cost": 0,
+          "tokens": 611601
+        },
+        {
+          "t": 1796115969268,
+          "cost": 0,
+          "tokens": 641490
+        },
+        {
+          "t": 1796115974346,
+          "cost": 0,
+          "tokens": 672476
+        },
+        {
+          "t": 1796115981817,
+          "cost": 0,
+          "tokens": 704255
+        },
+        {
+          "t": 1796116022169,
+          "cost": 0,
+          "tokens": 768735
+        },
+        {
+          "t": 1796116031919,
+          "cost": 0,
+          "tokens": 801569
+        },
+        {
+          "t": 1796116037653,
+          "cost": 0,
+          "tokens": 834986
+        },
+        {
+          "t": 1796116042759,
+          "cost": 0,
+          "tokens": 869266
+        },
+        {
+          "t": 1796116046103,
+          "cost": 0,
+          "tokens": 903941
+        },
+        {
+          "t": 1796116176802,
+          "cost": 0,
+          "tokens": 973906
+        },
+        {
+          "t": 1796116221845,
+          "cost": 0,
+          "tokens": 1009527
+        },
+        {
+          "t": 1796116224963,
+          "cost": 0,
+          "tokens": 1045357
+        },
+        {
+          "t": 1796116232954,
+          "cost": 0,
+          "tokens": 1081784
+        },
+        {
+          "t": 1796116243483,
+          "cost": 0,
+          "tokens": 1156748
+        },
+        {
+          "t": 1796116250758,
+          "cost": 0,
+          "tokens": 1195084
+        },
+        {
+          "t": 1796116256069,
+          "cost": 0,
+          "tokens": 1233867
+        },
+        {
+          "t": 1796116261999,
+          "cost": 0,
+          "tokens": 1272982
+        },
+        {
+          "t": 1796116272409,
+          "cost": 0,
+          "tokens": 1353288
+        },
+        {
+          "t": 1796116280337,
+          "cost": 0,
+          "tokens": 1394060
+        },
+        {
+          "t": 1796268417560,
+          "cost": 0,
+          "tokens": 1435653
+        }
+      ],
+      "dispatches": [
+        {
+          "kind": "skill",
+          "name": "run",
+          "start": 1796115962138,
+          "durationMs": 27,
+          "id": "tooluse_SXjWP3r4WxfryLArDPtUUt",
+          "ownerAgentId": "16e0977d-2b63-422b-bb43-bcb5f78fd76d",
+          "relationshipStatus": "root",
+          "acknowledgedAt": 1796115962165,
+          "completedAt": 1796115962165,
+          "elapsedMs": 27,
+          "status": "completed",
+          "attributionStatus": "estimated",
+          "attributionScope": "owner-window",
+          "tokens": {
+            "input": 27977,
+            "output": 64,
+            "cacheRead": 0,
+            "cacheCreation": 0,
+            "cacheCreation1h": 0,
+            "total": 28041
+          }
+        }
+      ],
+      "costSource": "native-estimate",
+      "costBasis": "standard-api-tokens",
+      "dispatchesComplete": true,
+      "rootOwnCostUSD": 0,
+      "unlinkedCostUSD": 0,
+      "unlinkedAgentIds": [],
+      "observedEnd": 1796285087978,
+      "rootOwnTokens": {
+        "input": 1425073,
+        "output": 10580,
+        "cacheRead": 0,
+        "cacheCreation": 0,
+        "cacheCreation1h": 0,
+        "total": 1435653
+      },
+      "unlinkedTokens": {
+        "input": 0,
+        "output": 0,
+        "cacheRead": 0,
+        "cacheCreation": 0,
+        "cacheCreation1h": 0,
+        "total": 0
+      },
+      "modelTimeline": [
+        {
+          "t": 1796115819679,
+          "model": "bedrock/qwen.qwen3-coder-30b-a3b-v1:0",
+          "costUSD": 0,
+          "tokens": 13858
+        },
+        {
+          "t": 1796115821753,
+          "model": "bedrock/qwen.qwen3-coder-30b-a3b-v1:0",
+          "costUSD": 0,
+          "tokens": 16717
+        },
+        {
+          "t": 1796115823781,
+          "model": "bedrock/qwen.qwen3-coder-30b-a3b-v1:0",
+          "costUSD": 0,
+          "tokens": 18494
+        },
+        {
+          "t": 1796115826709,
+          "model": "bedrock/qwen.qwen3-coder-30b-a3b-v1:0",
+          "costUSD": 0,
+          "tokens": 18771
+        },
+        {
+          "t": 1796115828385,
+          "model": "bedrock/qwen.qwen3-coder-30b-a3b-v1:0",
+          "costUSD": 0,
+          "tokens": 20552
+        },
+        {
+          "t": 1796115830416,
+          "model": "bedrock/qwen.qwen3-coder-30b-a3b-v1:0",
+          "costUSD": 0,
+          "tokens": 20715
+        },
+        {
+          "t": 1796115833617,
+          "model": "bedrock/qwen.qwen3-coder-30b-a3b-v1:0",
+          "costUSD": 0,
+          "tokens": 21490
+        },
+        {
+          "t": 1796115835655,
+          "model": "bedrock/qwen.qwen3-coder-30b-a3b-v1:0",
+          "costUSD": 0,
+          "tokens": 22436
+        },
+        {
+          "t": 1796115839226,
+          "model": "bedrock/qwen.qwen3-coder-30b-a3b-v1:0",
+          "costUSD": 0,
+          "tokens": 22969
+        },
+        {
+          "t": 1796115844880,
+          "model": "bedrock/qwen.qwen3-coder-30b-a3b-v1:0",
+          "costUSD": 0,
+          "tokens": 23344
+        },
+        {
+          "t": 1796115846582,
+          "model": "bedrock/qwen.qwen3-coder-30b-a3b-v1:0",
+          "costUSD": 0,
+          "tokens": 23510
+        },
+        {
+          "t": 1796115848718,
+          "model": "bedrock/qwen.qwen3-coder-30b-a3b-v1:0",
+          "costUSD": 0,
+          "tokens": 23824
+        },
+        {
+          "t": 1796115852540,
+          "model": "bedrock/qwen.qwen3-coder-30b-a3b-v1:0",
+          "costUSD": 0,
+          "tokens": 24298
+        },
+        {
+          "t": 1796115872367,
+          "model": "bedrock/qwen.qwen3-coder-30b-a3b-v1:0",
+          "costUSD": 0,
+          "tokens": 24479
+        },
+        {
+          "t": 1796115875035,
+          "model": "bedrock/qwen.qwen3-coder-30b-a3b-v1:0",
+          "costUSD": 0,
+          "tokens": 24786
+        },
+        {
+          "t": 1796115878358,
+          "model": "bedrock/qwen.qwen3-coder-30b-a3b-v1:0",
+          "costUSD": 0,
+          "tokens": 24943
+        },
+        {
+          "t": 1796115881473,
+          "model": "bedrock/qwen.qwen3-coder-30b-a3b-v1:0",
+          "costUSD": 0,
+          "tokens": 25175
+        },
+        {
+          "t": 1796115887146,
+          "model": "bedrock/qwen.qwen3-coder-30b-a3b-v1:0",
+          "costUSD": 0,
+          "tokens": 25571
+        },
+        {
+          "t": 1796115889506,
+          "model": "bedrock/qwen.qwen3-coder-30b-a3b-v1:0",
+          "costUSD": 0,
+          "tokens": 25762
+        },
+        {
+          "t": 1796115892337,
+          "model": "bedrock/qwen.qwen3-coder-30b-a3b-v1:0",
+          "costUSD": 0,
+          "tokens": 26308
+        },
+        {
+          "t": 1796115913632,
+          "model": "bedrock/qwen.qwen3-coder-30b-a3b-v1:0",
+          "costUSD": 0,
+          "tokens": 26452
+        },
+        {
+          "t": 1796115920428,
+          "model": "bedrock/qwen.qwen3-coder-30b-a3b-v1:0",
+          "costUSD": 0,
+          "tokens": 26611
+        },
+        {
+          "t": 1796115926867,
+          "model": "bedrock/qwen.qwen3-coder-30b-a3b-v1:0",
+          "costUSD": 0,
+          "tokens": 26683
+        },
+        {
+          "t": 1796115929552,
+          "model": "bedrock/qwen.qwen3-coder-30b-a3b-v1:0",
+          "costUSD": 0,
+          "tokens": 26782
+        },
+        {
+          "t": 1796115962138,
+          "model": "bedrock/qwen.qwen3-coder-30b-a3b-v1:0",
+          "costUSD": 0,
+          "tokens": 28041
+        },
+        {
+          "t": 1796115966248,
+          "model": "bedrock/qwen.qwen3-coder-30b-a3b-v1:0",
+          "costUSD": 0,
+          "tokens": 29030
+        },
+        {
+          "t": 1796115969268,
+          "model": "bedrock/qwen.qwen3-coder-30b-a3b-v1:0",
+          "costUSD": 0,
+          "tokens": 29889
+        },
+        {
+          "t": 1796115974346,
+          "model": "bedrock/qwen.qwen3-coder-30b-a3b-v1:0",
+          "costUSD": 0,
+          "tokens": 30986
+        },
+        {
+          "t": 1796115981817,
+          "model": "bedrock/qwen.qwen3-coder-30b-a3b-v1:0",
+          "costUSD": 0,
+          "tokens": 31779
+        },
+        {
+          "t": 1796115986150,
+          "model": "bedrock/qwen.qwen3-coder-30b-a3b-v1:0",
+          "costUSD": 0,
+          "tokens": 32162
+        },
+        {
+          "t": 1796116022169,
+          "model": "bedrock/qwen.qwen3-coder-30b-a3b-v1:0",
+          "costUSD": 0,
+          "tokens": 32318
+        },
+        {
+          "t": 1796116031919,
+          "model": "bedrock/qwen.qwen3-coder-30b-a3b-v1:0",
+          "costUSD": 0,
+          "tokens": 32834
+        },
+        {
+          "t": 1796116037653,
+          "model": "bedrock/qwen.qwen3-coder-30b-a3b-v1:0",
+          "costUSD": 0,
+          "tokens": 33417
+        },
+        {
+          "t": 1796116042759,
+          "model": "bedrock/qwen.qwen3-coder-30b-a3b-v1:0",
+          "costUSD": 0,
+          "tokens": 34280
+        },
+        {
+          "t": 1796116046103,
+          "model": "bedrock/qwen.qwen3-coder-30b-a3b-v1:0",
+          "costUSD": 0,
+          "tokens": 34675
+        },
+        {
+          "t": 1796116048919,
+          "model": "bedrock/qwen.qwen3-coder-30b-a3b-v1:0",
+          "costUSD": 0,
+          "tokens": 34834
+        },
+        {
+          "t": 1796116176802,
+          "model": "bedrock/qwen.qwen3-coder-30b-a3b-v1:0",
+          "costUSD": 0,
+          "tokens": 35131
+        },
+        {
+          "t": 1796116221845,
+          "model": "bedrock/qwen.qwen3-coder-30b-a3b-v1:0",
+          "costUSD": 0,
+          "tokens": 35621
+        },
+        {
+          "t": 1796116224963,
+          "model": "bedrock/qwen.qwen3-coder-30b-a3b-v1:0",
+          "costUSD": 0,
+          "tokens": 35830
+        },
+        {
+          "t": 1796116232954,
+          "model": "bedrock/qwen.qwen3-coder-30b-a3b-v1:0",
+          "costUSD": 0,
+          "tokens": 36427
+        },
+        {
+          "t": 1796116240253,
+          "model": "bedrock/qwen.qwen3-coder-30b-a3b-v1:0",
+          "costUSD": 0,
+          "tokens": 37227
+        },
+        {
+          "t": 1796116243483,
+          "model": "bedrock/qwen.qwen3-coder-30b-a3b-v1:0",
+          "costUSD": 0,
+          "tokens": 37737
+        },
+        {
+          "t": 1796116250758,
+          "model": "bedrock/qwen.qwen3-coder-30b-a3b-v1:0",
+          "costUSD": 0,
+          "tokens": 38336
+        },
+        {
+          "t": 1796116256069,
+          "model": "bedrock/qwen.qwen3-coder-30b-a3b-v1:0",
+          "costUSD": 0,
+          "tokens": 38783
+        },
+        {
+          "t": 1796116261999,
+          "model": "bedrock/qwen.qwen3-coder-30b-a3b-v1:0",
+          "costUSD": 0,
+          "tokens": 39115
+        },
+        {
+          "t": 1796116268816,
+          "model": "bedrock/qwen.qwen3-coder-30b-a3b-v1:0",
+          "costUSD": 0,
+          "tokens": 39913
+        },
+        {
+          "t": 1796116272409,
+          "model": "bedrock/qwen.qwen3-coder-30b-a3b-v1:0",
+          "costUSD": 0,
+          "tokens": 40393
+        },
+        {
+          "t": 1796116280337,
+          "model": "bedrock/qwen.qwen3-coder-30b-a3b-v1:0",
+          "costUSD": 0,
+          "tokens": 40772
+        },
+        {
+          "t": 1796268417560,
+          "model": "bedrock/qwen.qwen3-coder-30b-a3b-v1:0",
+          "costUSD": 0,
+          "tokens": 41593
+        }
+      ],
+      "routedTurnsPct": 0,
+      "skillInvocations": [
+        {
+          "name": "run",
+          "totalCalls": 1,
+          "successCount": 1,
+          "failureCount": 0
+        }
+      ],
+      "agentInvocations": [],
+      "commandInvocations": [],
+      "sessionSource": "Pure chat"
+    }
+  ]
+}
