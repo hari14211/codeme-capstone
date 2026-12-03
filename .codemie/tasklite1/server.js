@@ -1,33 +1,46 @@
 const express = require('express');
-const db = require('./db');
+const path = require('path');
+const { createStore } = require('./store');
 
-const app = express();
-app.use(express.json());
-app.use(express.static('public'));
+function createApp(store = createStore()) {
+  const app = express();
+  app.use(express.json());
+  app.use(express.static(path.join(__dirname, 'public')));
 
-// List all tasks
-app.get('/api/tasks', (req, res) => {
-  const rows = db.prepare('SELECT * FROM tasks').all();
-  res.json(rows);
-});
+  const parseId = req => {
+    const id = Number(req.params.id);
+    return Number.isInteger(id) && id > 0 ? id : null;
+  };
 
-// Add task
-app.post('/api/tasks', (req, res) => {
-  const title = req.body.title;
-  db.exec(`INSERT INTO tasks (title, completed) VALUES ('${title}', 0)`);
-  res.json({ message: 'ok' });
-});
+  app.get('/api/tasks', (req, res) => {
+    res.json(store.list());
+  });
 
-// Mark complete
-app.put('/api/tasks/:id/complete', (req, res) => {
-  db.exec(`UPDATE tasks SET completed = 1 WHERE id = ${req.params.id}`);
-  res.json({ message: 'ok' });
-});
+  app.post('/api/tasks', (req, res) => {
+    const title = typeof req.body?.title === 'string' ? req.body.title.trim() : '';
+    if (!title) return res.status(400).json({ error: 'title is required' });
+    res.status(201).json(store.add(title));
+  });
 
-// Delete task
-app.delete('/api/tasks/:id', (req, res) => {
-  db.exec(`DELETE FROM tasks WHERE id = ${req.params.id}`);
-  res.json({ message: 'ok' });
-});
+  app.put('/api/tasks/:id/complete', (req, res) => {
+    const id = parseId(req);
+    const task = id && store.complete(id);
+    if (!task) return res.status(404).json({ error: 'task not found' });
+    res.json(task);
+  });
 
-app.listen(3000, () => console.log('Server running on 3000'));
+  app.delete('/api/tasks/:id', (req, res) => {
+    const id = parseId(req);
+    if (!id || !store.remove(id)) return res.status(404).json({ error: 'task not found' });
+    res.json({ message: 'ok' });
+  });
+
+  return app;
+}
+
+if (require.main === module) {
+  const port = process.env.PORT || 3001;
+  createApp().listen(port, () => console.log(`TaskLite running on http://localhost:${port}`));
+}
+
+module.exports = { createApp };
