@@ -1,0 +1,503 @@
+{
+  "meta": {
+    "generatedAt": "2026-12-03T08:04:49.678Z",
+    "rangeLabel": "all",
+    "agents": [
+      "claude"
+    ],
+    "projectFilter": "all",
+    "totals": {
+      "sessions": 1,
+      "durationMs": 71264232,
+      "turns": 30,
+      "files": 9,
+      "netLines": 49,
+      "toolCallsTotal": 29,
+      "toolSuccessRate": 86.2,
+      "totalCostUSD": 0,
+      "cacheReadCostUSD": 0,
+      "pricedSessions": 1
+    },
+    "unpricedModels": [
+      "bedrock/qwen.qwen3-coder-30b-a3b-v1:0"
+    ],
+    "estimatedModels": [],
+    "localModels": [],
+    "coverage": [
+      {
+        "agentName": "claude",
+        "total": 1,
+        "priced": 1,
+        "withLog": 1
+      }
+    ],
+    "userEmail": "haribabu_n@epam.com",
+    "periodStart": "2026-12-02T12:17:01.972Z",
+    "periodEnd": "2026-12-03T08:04:46.204Z"
+  },
+  "sessions": [
+    {
+      "sessionId": "c2aee75c-b89e-4190-8cda-5fdc5d7860f8",
+      "agentName": "claude",
+      "provider": "ai-run-sso",
+      "title": "@sdlc-dev-assistant Implement the changes described in .codemie/tasklite1/IMPLEMENTATION_SUMMARY.md, test them, create a feature branch, and raise a pull request against the repository's default branch.",
+      "project": "C:\\Users\\HaribabuN\\PycharmProjects\\Codemie capstone project",
+      "branch": "codemie",
+      "startTime": 1796213821972,
+      "durationMs": 71264232,
+      "turns": 30,
+      "fileOps": 9,
+      "linesAdded": 49,
+      "linesRemoved": 0,
+      "linesModified": 0,
+      "netLines": 49,
+      "filesChanged": 1,
+      "filesWritten": 1,
+      "filesEdited": 0,
+      "toolCallsTotal": 29,
+      "toolCallsSuccess": 25,
+      "toolCallsFailure": 4,
+      "models": [
+        "qwen3-coder-30b-a3b-v1"
+      ],
+      "languages": [
+        "markdown",
+        "javascript",
+        "json"
+      ],
+      "tools": [
+        {
+          "toolName": "PowerShell",
+          "totalCalls": 10,
+          "successCount": 7,
+          "failureCount": 3,
+          "successRate": 70
+        },
+        {
+          "toolName": "Read",
+          "totalCalls": 8,
+          "successCount": 8,
+          "failureCount": 0,
+          "successRate": 100
+        },
+        {
+          "toolName": "Bash",
+          "totalCalls": 6,
+          "successCount": 6,
+          "failureCount": 0,
+          "successRate": 100
+        },
+        {
+          "toolName": "Glob",
+          "totalCalls": 2,
+          "successCount": 2,
+          "failureCount": 0,
+          "successRate": 100
+        },
+        {
+          "toolName": "SendFeedback",
+          "totalCalls": 2,
+          "successCount": 1,
+          "failureCount": 1,
+          "successRate": 50
+        },
+        {
+          "toolName": "Write",
+          "totalCalls": 1,
+          "successCount": 1,
+          "failureCount": 0,
+          "successRate": 100
+        }
+      ],
+      "tokens": {
+        "input": 949090,
+        "output": 3721,
+        "cacheRead": 0,
+        "cacheCreation": 0,
+        "cacheCreation1h": 0,
+        "total": 952811
+      },
+      "costUSD": 0,
+      "cacheReadCostUSD": 0,
+      "perModelCost": [
+        {
+          "model": "bedrock/qwen.qwen3-coder-30b-a3b-v1:0",
+          "tokens": {
+            "input": 949090,
+            "output": 3721,
+            "cacheRead": 0,
+            "cacheCreation": 0,
+            "cacheCreation1h": 0,
+            "total": 952811
+          },
+          "costUSD": 0,
+          "unpriced": true
+        }
+      ],
+      "hadLog": true,
+      "agentSessionFile": "C:\\Users\\HaribabuN\\.claude\\projects\\C--Users-HaribabuN-PycharmProjects-Codemie-capstone-project\\75e03066-120e-449c-baf0-cf4498577a94.jsonl",
+      "costSeries": [
+        {
+          "t": 1796282128929,
+          "cost": 0,
+          "tokens": 23175
+        },
+        {
+          "t": 1796282131052,
+          "cost": 0,
+          "tokens": 46906
+        },
+        {
+          "t": 1796282135265,
+          "cost": 0,
+          "tokens": 73503
+        },
+        {
+          "t": 1796282138141,
+          "cost": 0,
+          "tokens": 101880
+        },
+        {
+          "t": 1796282142479,
+          "cost": 0,
+          "tokens": 130532
+        },
+        {
+          "t": 1796282143841,
+          "cost": 0,
+          "tokens": 159398
+        },
+        {
+          "t": 1796282145168,
+          "cost": 0,
+          "tokens": 188831
+        },
+        {
+          "t": 1796282150737,
+          "cost": 0,
+          "tokens": 218609
+        },
+        {
+          "t": 1796282152272,
+          "cost": 0,
+          "tokens": 248448
+        },
+        {
+          "t": 1796282154434,
+          "cost": 0,
+          "tokens": 278622
+        },
+        {
+          "t": 1796282155858,
+          "cost": 0,
+          "tokens": 309687
+        },
+        {
+          "t": 1796282158823,
+          "cost": 0,
+          "tokens": 340900
+        },
+        {
+          "t": 1796282159954,
+          "cost": 0,
+          "tokens": 372409
+        },
+        {
+          "t": 1796282162512,
+          "cost": 0,
+          "tokens": 404183
+        },
+        {
+          "t": 1796282174670,
+          "cost": 0,
+          "tokens": 436434
+        },
+        {
+          "t": 1796282176813,
+          "cost": 0,
+          "tokens": 468819
+        },
+        {
+          "t": 1796282186469,
+          "cost": 0,
+          "tokens": 501265
+        },
+        {
+          "t": 1796282312836,
+          "cost": 0,
+          "tokens": 533976
+        },
+        {
+          "t": 1796282353069,
+          "cost": 0,
+          "tokens": 566788
+        },
+        {
+          "t": 1796282446381,
+          "cost": 0,
+          "tokens": 600256
+        },
+        {
+          "t": 1796282497689,
+          "cost": 0,
+          "tokens": 633822
+        },
+        {
+          "t": 1796282501783,
+          "cost": 0,
+          "tokens": 667461
+        },
+        {
+          "t": 1796282511054,
+          "cost": 0,
+          "tokens": 701162
+        },
+        {
+          "t": 1796282519720,
+          "cost": 0,
+          "tokens": 735638
+        },
+        {
+          "t": 1796282526123,
+          "cost": 0,
+          "tokens": 770924
+        },
+        {
+          "t": 1796282542120,
+          "cost": 0,
+          "tokens": 806352
+        },
+        {
+          "t": 1796282544339,
+          "cost": 0,
+          "tokens": 841962
+        },
+        {
+          "t": 1796282558003,
+          "cost": 0,
+          "tokens": 878563
+        },
+        {
+          "t": 1796282559762,
+          "cost": 0,
+          "tokens": 915415
+        },
+        {
+          "t": 1796282562350,
+          "cost": 0,
+          "tokens": 952811
+        }
+      ],
+      "costSource": "native-estimate",
+      "costBasis": "standard-api-tokens",
+      "dispatchesComplete": true,
+      "rootOwnCostUSD": 0,
+      "unlinkedCostUSD": 0,
+      "unlinkedAgentIds": [],
+      "observedEnd": 1796285086204,
+      "rootOwnTokens": {
+        "input": 949090,
+        "output": 3721,
+        "cacheRead": 0,
+        "cacheCreation": 0,
+        "cacheCreation1h": 0,
+        "total": 952811
+      },
+      "unlinkedTokens": {
+        "input": 0,
+        "output": 0,
+        "cacheRead": 0,
+        "cacheCreation": 0,
+        "cacheCreation1h": 0,
+        "total": 0
+      },
+      "modelTimeline": [
+        {
+          "t": 1796282128929,
+          "model": "bedrock/qwen.qwen3-coder-30b-a3b-v1:0",
+          "costUSD": 0,
+          "tokens": 23175
+        },
+        {
+          "t": 1796282131052,
+          "model": "bedrock/qwen.qwen3-coder-30b-a3b-v1:0",
+          "costUSD": 0,
+          "tokens": 23731
+        },
+        {
+          "t": 1796282135265,
+          "model": "bedrock/qwen.qwen3-coder-30b-a3b-v1:0",
+          "costUSD": 0,
+          "tokens": 26597
+        },
+        {
+          "t": 1796282138141,
+          "model": "bedrock/qwen.qwen3-coder-30b-a3b-v1:0",
+          "costUSD": 0,
+          "tokens": 28377
+        },
+        {
+          "t": 1796282142479,
+          "model": "bedrock/qwen.qwen3-coder-30b-a3b-v1:0",
+          "costUSD": 0,
+          "tokens": 28652
+        },
+        {
+          "t": 1796282143841,
+          "model": "bedrock/qwen.qwen3-coder-30b-a3b-v1:0",
+          "costUSD": 0,
+          "tokens": 28866
+        },
+        {
+          "t": 1796282145168,
+          "model": "bedrock/qwen.qwen3-coder-30b-a3b-v1:0",
+          "costUSD": 0,
+          "tokens": 29433
+        },
+        {
+          "t": 1796282150737,
+          "model": "bedrock/qwen.qwen3-coder-30b-a3b-v1:0",
+          "costUSD": 0,
+          "tokens": 29778
+        },
+        {
+          "t": 1796282152272,
+          "model": "bedrock/qwen.qwen3-coder-30b-a3b-v1:0",
+          "costUSD": 0,
+          "tokens": 29839
+        },
+        {
+          "t": 1796282154434,
+          "model": "bedrock/qwen.qwen3-coder-30b-a3b-v1:0",
+          "costUSD": 0,
+          "tokens": 30174
+        },
+        {
+          "t": 1796282155858,
+          "model": "bedrock/qwen.qwen3-coder-30b-a3b-v1:0",
+          "costUSD": 0,
+          "tokens": 31065
+        },
+        {
+          "t": 1796282158823,
+          "model": "bedrock/qwen.qwen3-coder-30b-a3b-v1:0",
+          "costUSD": 0,
+          "tokens": 31213
+        },
+        {
+          "t": 1796282159954,
+          "model": "bedrock/qwen.qwen3-coder-30b-a3b-v1:0",
+          "costUSD": 0,
+          "tokens": 31509
+        },
+        {
+          "t": 1796282162512,
+          "model": "bedrock/qwen.qwen3-coder-30b-a3b-v1:0",
+          "costUSD": 0,
+          "tokens": 31774
+        },
+        {
+          "t": 1796282174670,
+          "model": "bedrock/qwen.qwen3-coder-30b-a3b-v1:0",
+          "costUSD": 0,
+          "tokens": 32251
+        },
+        {
+          "t": 1796282176813,
+          "model": "bedrock/qwen.qwen3-coder-30b-a3b-v1:0",
+          "costUSD": 0,
+          "tokens": 32385
+        },
+        {
+          "t": 1796282186469,
+          "model": "bedrock/qwen.qwen3-coder-30b-a3b-v1:0",
+          "costUSD": 0,
+          "tokens": 32446
+        },
+        {
+          "t": 1796282312836,
+          "model": "bedrock/qwen.qwen3-coder-30b-a3b-v1:0",
+          "costUSD": 0,
+          "tokens": 32711
+        },
+        {
+          "t": 1796282353069,
+          "model": "bedrock/qwen.qwen3-coder-30b-a3b-v1:0",
+          "costUSD": 0,
+          "tokens": 32812
+        },
+        {
+          "t": 1796282446381,
+          "model": "bedrock/qwen.qwen3-coder-30b-a3b-v1:0",
+          "costUSD": 0,
+          "tokens": 33468
+        },
+        {
+          "t": 1796282497689,
+          "model": "bedrock/qwen.qwen3-coder-30b-a3b-v1:0",
+          "costUSD": 0,
+          "tokens": 33566
+        },
+        {
+          "t": 1796282501783,
+          "model": "bedrock/qwen.qwen3-coder-30b-a3b-v1:0",
+          "costUSD": 0,
+          "tokens": 33639
+        },
+        {
+          "t": 1796282511054,
+          "model": "bedrock/qwen.qwen3-coder-30b-a3b-v1:0",
+          "costUSD": 0,
+          "tokens": 33701
+        },
+        {
+          "t": 1796282519720,
+          "model": "bedrock/qwen.qwen3-coder-30b-a3b-v1:0",
+          "costUSD": 0,
+          "tokens": 34476
+        },
+        {
+          "t": 1796282526123,
+          "model": "bedrock/qwen.qwen3-coder-30b-a3b-v1:0",
+          "costUSD": 0,
+          "tokens": 35286
+        },
+        {
+          "t": 1796282542120,
+          "model": "bedrock/qwen.qwen3-coder-30b-a3b-v1:0",
+          "costUSD": 0,
+          "tokens": 35428
+        },
+        {
+          "t": 1796282544339,
+          "model": "bedrock/qwen.qwen3-coder-30b-a3b-v1:0",
+          "costUSD": 0,
+          "tokens": 35610
+        },
+        {
+          "t": 1796282558003,
+          "model": "bedrock/qwen.qwen3-coder-30b-a3b-v1:0",
+          "costUSD": 0,
+          "tokens": 36601
+        },
+        {
+          "t": 1796282559762,
+          "model": "bedrock/qwen.qwen3-coder-30b-a3b-v1:0",
+          "costUSD": 0,
+          "tokens": 36852
+        },
+        {
+          "t": 1796282562350,
+          "model": "bedrock/qwen.qwen3-coder-30b-a3b-v1:0",
+          "costUSD": 0,
+          "tokens": 37396
+        }
+      ],
+      "routedTurnsPct": 0,
+      "skillInvocations": [],
+      "agentInvocations": [],
+      "commandInvocations": [],
+      "sessionSource": "Pure chat"
+    }
+  ]
+}
