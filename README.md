@@ -54,7 +54,6 @@ cd .codemie/tasklite1
 npm test
 ```
 
-Playwright E2E/API tests live in `.codemie/tasklite1/tests/` — see [.codemie/tasklite1/tests/TESTING.md](.codemie/tasklite1/tests/TESTING.md) for setup, commands and troubleshooting.
 
 ## API Summary
 
@@ -70,7 +69,7 @@ Playwright E2E/API tests live in `.codemie/tasklite1/tests/` — see [.codemie/t
 - `id` must be a positive integer; malformed IDs return 404
 
 ## Storage
-Tasks are stored in `.codemie/tasklite1/tasks.json`. The JSON file replaces `better-sqlite3`, whose native build fails on some Windows setups.
+
 
 Writes are performed by writing a temp file and renaming it into place to reduce the chance of partial writes after crashes.
 
