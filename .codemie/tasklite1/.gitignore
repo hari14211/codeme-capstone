@@ -1,0 +1,38 @@
+# Playwright Test Artifacts
+tests/reports/
+test-results/
+playwright-report/
+playwright/.cache/
+
+# Screenshots & Videos
+*.png
+*.jpg
+*.webm
+
+# Traces
+*.zip
+
+# Node modules
+node_modules/
+
+# Environment
+.env
+.env.local
+
+# TypeScript
+dist/
+*.tsbuildinfo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Test data
+tasks.json.bak
+tasks-test.json
