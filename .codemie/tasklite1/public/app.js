@@ -2,21 +2,31 @@ async function load() {
   const res = await fetch('/api/tasks');
   const tasks = await res.json();
   const list = document.getElementById('list');
-  list.innerHTML = '';
+  list.replaceChildren();
   tasks.forEach(t => {
-    list.innerHTML += `<li>${t.title} ${t.completed ? '(done)' : ''}
-      <button onclick="done(${t.id})">Done</button>
-      <button onclick="del(${t.id})">Delete</button></li>`;
+    const li = document.createElement('li');
+    li.append(t.completed ? `${t.title} (done)` : t.title);
+    const doneBtn = document.createElement('button');
+    doneBtn.textContent = 'Done';
+    doneBtn.onclick = () => done(t.id);
+    const delBtn = document.createElement('button');
+    delBtn.textContent = 'Delete';
+    delBtn.onclick = () => del(t.id);
+    li.append(' ', doneBtn, ' ', delBtn);
+    list.append(li);
   });
 }
 
 async function addTask() {
-  const title = document.getElementById('title').value;
+  const input = document.getElementById('title');
+  const title = input.value.trim();
+  if (!title) return;
   await fetch('/api/tasks', {
     method: 'POST',
     headers: { 'Content-Type': 'application/json' },
     body: JSON.stringify({ title })
   });
+  input.value = '';
   load();
 }
 
