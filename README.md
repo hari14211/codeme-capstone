@@ -54,6 +54,7 @@ cd .codemie/tasklite1
 npm test
 ```
 
+
 ## API Summary
 
 | Method | Path | Description | Success | Errors |
@@ -68,7 +69,7 @@ npm test
 - `id` must be a positive integer; malformed IDs return 404
 
 ## Storage
-Tasks are stored in `.codemie/tasklite1/tasks.json`.
+
 
 Writes are performed by writing a temp file and renaming it into place to reduce the chance of partial writes after crashes.
 
